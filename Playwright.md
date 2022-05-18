@@ -1,8 +1,8 @@
 ![playwright-logo](https://user-images.githubusercontent.com/27011431/168478153-d0534455-fb6b-4edb-9e15-fcb687bfad9f.png)  
 # Presentation
-**Playwright** (https://playwright.dev) is a browser automation libraries for Node.js.  
-This Microsoft project started in 2019 by some of the former Puppeteer team from Google.
-First released in 2020.
+**Playwright** (https://playwright.dev) is a browser automation framework.  
+This Microsoft project started in 2019 by the developers ([Andrey Lushnikov](https://github.com/aslushnikov), [Pavel Feldman](https://github.com/pavelfeldman)...) from Puppeteer (Google project).  
+This library was first released in 2020.
 
 
 -Cross-browser engines: Chromium (Chrome, MS Edge, Opera...), Gecko (Firefox), WebKit (Safari)  
@@ -10,7 +10,7 @@ First released in 2020.
 -Cross-language: JavaScript, TypeScript, Python, Java, .Net  
 -Free and open source mostly written in TypeScript (https://github.com/microsoft/playwright)  
 -Implements all basic features (headless, emulating, tracing, codegen, video, screenshot, parallelism, runner...)  
--Integrated with different testing frameworks (Mocha, NUnit...) _[show cases...](https://playwright.dev/docs/showcase#examples)_
+-Integrated with different testing frameworks (Mocha, NUnit, Pytest...) _[show cases...](https://playwright.dev/docs/showcase#examples)_
 
 # Playwright stack
 ![playwright-stack](https://user-images.githubusercontent.com/27011431/168480621-6df0275f-10a4-4022-ba77-fed1d43ed04a.png)  
