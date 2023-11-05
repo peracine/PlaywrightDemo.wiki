@@ -11,7 +11,7 @@ npm init playwright@latest
 # Testing
 The provided [JavaScript code](https://github.com/peracine/PlaywrightDemo/tree/master/JavaScript) project shows how to write tests with the [Playwright test runner](https://www.npmjs.com/package/@playwright/test).
 
-Run the following command from the 'tests' directory
+Run the following command from the 'JavaScript' directory
 ```console
 npx playwright test
 ```
